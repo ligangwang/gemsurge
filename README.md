@@ -33,8 +33,10 @@ in rounds of 10, across eight worlds. Play it at <https://dingn.com/play/gemsurg
   surge's points large, and a tap plays the end faster.
 - **Daily board**: 20 moves, the same board and refills for everyone each UTC
   day.
-- English, Chinese, Spanish, Brazilian Portuguese, Indonesian, Japanese and
-  Korean, with the language switchable mid-game (packs in `src/locales/`).
+- English, Simplified and Traditional Chinese, Spanish, Brazilian
+  Portuguese, Indonesian, Japanese, Korean, Thai, Malay, Filipino, Hindi,
+  Vietnamese, German and French, with the language switchable mid-game
+  (packs in `src/locales/`).
 
 ## Coins and upgrades
 

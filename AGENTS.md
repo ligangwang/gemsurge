@@ -14,7 +14,7 @@ Notes for AI coding agents working on Gem Surge.
 - Save with `sdk.storage` / `sdk.progress`, never `localStorage` or cookies,
   which the sandbox blocks. Keep every URL relative (`base: "./"`).
 - UI strings go through `t()` in English; each other language has a pack in
-  `src/locales/<lang>.json` (zh-CN, es, pt-BR, id, ja, ko) mapping the English
+  `src/locales/<lang>.json` for each non-English language in game.json, mapping the English
   text to its translation. Add every new string to all the packs (a test
   checks they have the same keys and placeholders), and keep game.json's
   `languages`, `title` and `description` in step with the packs. dingn can

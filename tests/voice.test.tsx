@@ -68,6 +68,16 @@ test("each language is spoken in its own voice, or in English where the device h
   expect(id).toMatchObject({ text: "Awesome", lang: "en-US", voice: voices[1] });
 });
 
+test("dingn's newer languages get their own voices too", () => {
+  const speak = speech();
+  say("太棒了！", "zh-TW", "Awesome!");
+  // No French voice on this device: the English words, in English.
+  say("Génial\u00a0!", "fr", "Awesome!");
+  const [tw, fr] = speak.mock.calls.map((c) => c[0] as Line);
+  expect(tw).toMatchObject({ text: "太棒了", lang: "zh-TW", voice: voices[2] });
+  expect(fr).toMatchObject({ text: "Awesome", lang: "en-US", voice: voices[1] });
+});
+
 test("before the device lists its voices, the line is still tagged with the player's language", () => {
   const speak = vi.fn();
   vi.stubGlobal("SpeechSynthesisUtterance", Line);
