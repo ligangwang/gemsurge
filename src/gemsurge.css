@@ -389,11 +389,17 @@
 .moves-label { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #cdd2e0; }
 .score-n { margin: 0 0 8px; font-size: 30px; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
 .score-bar {
+  --star-offset: -50%;
+  --fill-angle: 90deg;
   position: relative;
   height: 12px;
   border-radius: 6px;
   background: rgba(255, 255, 255, 0.08);
   margin: 0 6px 10px;
+}
+[dir="rtl"] .score-bar {
+  --star-offset: 50%;
+  --fill-angle: 270deg;
 }
 .score-bar .fill,
 .fever-bar .fill {
@@ -401,17 +407,17 @@
   border-radius: inherit;
   transition: width 0.4s ease-out;
 }
-.score-bar .fill { background: linear-gradient(90deg, #3a86ff, #23e07a, #ffd23f); box-shadow: 0 0 12px rgba(80, 220, 160, 0.6); }
+.score-bar .fill { background: linear-gradient(var(--fill-angle), #3a86ff, #23e07a, #ffd23f); box-shadow: 0 0 12px rgba(80, 220, 160, 0.6); }
 .score-bar .mark {
   position: absolute;
   top: 50%;
-  transform: translate(-50%, -50%);
+  transform: translate(var(--star-offset), -50%);
   font-size: 20px;
   color: rgba(255, 255, 255, 0.25);
   text-shadow: 0 0 4px #000;
   transition: color 0.3s, transform 0.3s;
 }
-.score-bar .mark.on { color: #ffd23f; transform: translate(-50%, -50%) scale(1.25); text-shadow: 0 0 10px rgba(255, 210, 63, 0.9); }
+.score-bar .mark.on { color: #ffd23f; transform: translate(var(--star-offset), -50%) scale(1.25); text-shadow: 0 0 10px rgba(255, 210, 63, 0.9); }
 .hud-goals .eyebrow { margin: 0 0 8px; }
 .goal {
   display: flex;
