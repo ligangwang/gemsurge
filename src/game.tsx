@@ -1058,7 +1058,7 @@ function Hud(props: {
               <span
                 key={i}
                 className={`mark${props.shown >= v ? " on" : ""}`}
-                style={{ left: `${Math.min(100, (v / max) * 100)}%` }}
+                style={{ insetInlineStart: `${Math.min(100, (v / max) * 100)}%` }}
               >
                 ★
               </span>
@@ -1080,9 +1080,9 @@ function Hud(props: {
           >
             <GoalIcon goal={g.goal} />
             <span className="goal-label">{goalLabel(g.goal, t)}</span>
-            <span className="goal-count">
+            <bdi className="goal-count" dir="ltr">
               {g.done ? "✓" : `${g.have.toLocaleString()} / ${g.target.toLocaleString()}`}
-            </span>
+            </bdi>
           </div>
           );
         })}
