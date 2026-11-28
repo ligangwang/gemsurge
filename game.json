@@ -9,14 +9,16 @@
     "id": "Gem Surge",
     "ja": "Gem Surge",
     "ko": "Gem Surge",
-    "zh-TW": "寶石狂潮",
-    "th": "Gem Surge",
-    "ms": "Gem Surge",
-    "fil": "Gem Surge",
-    "hi": "Gem Surge",
-    "vi": "Gem Surge",
+    "ar": "Gem Surge",
     "de": "Gem Surge",
-    "fr": "Gem Surge"
+    "fil": "Gem Surge",
+    "fr": "Gem Surge",
+    "hi": "Gem Surge",
+    "ms": "Gem Surge",
+    "th": "Gem Surge",
+    "ur-PK": "Gem Surge",
+    "vi": "Gem Surge",
+    "zh-TW": "寶石狂潮"
   },
   "description": {
     "en": "A 3D match-3: swap glowing gems, build line blasters, bombs and prisms, combine them for huge chain reactions, and surge through 10,000 levels in rounds of 10, with a new title and reward each round, plus a daily board.",
@@ -26,14 +28,16 @@
     "id": "Match-3 3D: tukar permata yang bersinar, buat laser, bom, dan prisma, gabungkan untuk reaksi berantai yang dahsyat, dan taklukkan 10.000 level dalam ronde berisi 10 level, dengan gelar dan hadiah baru setiap ronde, plus papan harian.",
     "ja": "3D のマッチ3パズル。光る宝石を入れ替えて、レーザーや爆弾、プリズムを作り、組み合わせて大連鎖を起こそう。10 レベルずつのラウンドで 10,000 レベルに挑戦。ラウンドごとに新しい称号とごほうびがもらえ、デイリーボードもあります。",
     "ko": "3D 매치3 게임: 빛나는 보석을 바꿔 레이저, 폭탄, 프리즘을 만들고, 서로 합쳐 엄청난 연쇄 반응을 일으켜 보세요. 10레벨씩 이어지는 라운드로 10,000레벨에 도전하고, 라운드마다 새 칭호와 보상을 받아요. 오늘의 보드도 있어요.",
-    "zh-TW": "3D 三消遊戲：交換發光寶石，做出雷射、炸彈和稜鏡，組合它們引發連鎖爆炸，闖過 10000 關，每 10 關一局，每局都有新稱號和獎勵，還有每日棋盤。",
-    "th": "เกมจับคู่สาม 3 มิติ: สลับอัญมณีเรืองแสง สร้างเลเซอร์ ระเบิด และปริซึม ผสมกันเพื่อปฏิกิริยาลูกโซ่สุดอลังการ และพุ่งผ่าน 10,000 เลเวลในรอบละ 10 เลเวล พร้อมฉายาและรางวัลใหม่ทุกรอบ รวมถึงกระดานประจำวัน",
-    "ms": "Match-3 3D: tukar permata yang bercahaya, bina laser, bom dan prisma, gabungkan untuk tindak balas berantai yang hebat, dan rentasi 10,000 tahap dalam pusingan 10 tahap, dengan gelaran dan ganjaran baharu setiap pusingan, serta papan harian.",
-    "fil": "Isang 3D match-3: magpalit ng kumikinang na hiyas, gumawa ng laser, bomba at prism, pagsamahin sila para sa malalaking chain reaction, at lampasan ang 10,000 level sa mga round na tig-10, may bagong titulo at premyo bawat round, pati daily board.",
-    "hi": "एक 3D मैच-3 गेम: चमकते रत्न बदलें, लेज़र, बम और प्रिज़्म बनाएँ, उन्हें मिलाकर ज़बरदस्त चेन रिएक्शन करें, और 10 लेवल के राउंड में 10,000 लेवल पार करें, हर राउंड में नया टाइटल और इनाम, साथ में डेली बोर्ड भी।",
-    "vi": "Game ghép 3 3D: đổi chỗ những viên đá quý phát sáng, tạo laser, bom và lăng kính, kết hợp chúng để tạo phản ứng dây chuyền cực lớn, và vượt qua 10.000 cấp theo từng vòng 10 cấp, mỗi vòng có danh hiệu và phần thưởng mới, cùng bàn chơi hằng ngày.",
-    "de": "Ein 3D-Match-3: Tausche leuchtende Edelsteine, baue Laser, Bomben und Prismen, kombiniere sie zu riesigen Kettenreaktionen und stürme durch 10.000 Level in Runden zu je 10, mit neuem Titel und neuer Belohnung in jeder Runde, dazu ein Tagesbrett.",
-    "fr": "Un match-3 en 3D : échange des gemmes lumineuses, crée des lasers, des bombes et des prismes, combine-les pour d'énormes réactions en chaîne et traverse 10 000 niveaux en manches de 10, avec un nouveau titre et une récompense à chaque manche, plus un plateau du jour."
+    "ar": "لعبة مطابقة ثلاثية الأبعاد. بدّل الأحجار اللامعة واصنع قواطع صفوف وقنابل ومنشورات، ثم ادمجها لإحداث تفاعلات متتالية. العب 10,000 مستوى، مع لقب ومكافأة كل 10 مستويات ولوحة يومية.",
+    "de": "3D-Match-3: Tausche leuchtende Edelsteine, bilde Linienräumer, Bomben und Prismen und kombiniere sie für Kettenreaktionen. Spiele 10.000 Level, mit einem Titel und einer Belohnung alle zehn Level und einem täglichen Spielfeld.",
+    "fil": "3D na match-3. Pagpalitin ang mga kumikinang na hiyas at pagsamahin ang mga pambura ng hanay, bomba at prisma para sa malalaking sunod-sunod na pagsabog. May 10,000 antas, titulo at gantimpala bawat 10 antas, at bagong board araw-araw.",
+    "fr": "Un match-3 en 3D. Échangez des gemmes et combinez les bonus de ligne, bombes et prismes pour déclencher des réactions en chaîne. Parcourez 10 000 niveaux, avec un titre et une récompense tous les 10 niveaux et un plateau quotidien.",
+    "hi": "3D मैच-3 में चमकते रत्नों की जगह बदलें। पंक्ति साफ़ करने वाले रत्न, बम और प्रिज़्म बनाकर उन्हें मिलाएँ और बड़ी श्रृंखला शुरू करें। 10,000 स्तरों में हर 10 स्तर पर नया खिताब व इनाम पाएँ। एक दैनिक बोर्ड भी है।",
+    "ms": "Padanan tiga 3D. Tukar permata berkilau dan gabungkan peledak baris, bom dan prisma untuk mencetuskan reaksi berantai. Main 10,000 peringkat, dengan gelaran dan ganjaran setiap 10 peringkat, serta papan harian.",
+    "th": "เกมเรียงเพชร 3 มิติ สลับอัญมณีแล้วผสมตัวล้างแถว ระเบิด และปริซึมเพื่อสร้างปฏิกิริยาลูกโซ่ เล่น 10,000 ด่าน รับฉายาและรางวัลใหม่ทุก 10 ด่าน พร้อมกระดานประจำวัน",
+    "ur-PK": "تھری ڈی میچ تھری۔ چمکتے جواہرات کی جگہ بدلیں اور قطار صاف کرنے والے جواہرات، بم اور منشور ملا کر دھماکوں کا سلسلہ چلائیں۔ 10,000 لیولز کھیلیں، ہر 10 لیولز پر نیا لقب اور انعام پائیں، اور روزانہ کے بورڈ پر کھیلیں۔",
+    "vi": "Game xếp 3 ở dạng 3D. Đổi chỗ đá quý và kết hợp đá phá hàng, bom và lăng kính để tạo phản ứng dây chuyền. Vượt 10.000 màn, nhận danh hiệu và phần thưởng mỗi 10 màn, và chơi bàn mới hằng ngày.",
+    "zh-TW": "3D 三消遊戲。交換閃亮寶石，製造並組合直線爆破、炸彈和稜鏡，引發連鎖反應。挑戰 10,000 關，每 10 關獲得新稱號及獎勵，還有每日棋盤。"
   },
   "languages": [
     "en",
@@ -43,14 +47,16 @@
     "id",
     "ja",
     "ko",
-    "zh-TW",
-    "th",
-    "ms",
-    "fil",
-    "hi",
-    "vi",
+    "ar",
     "de",
-    "fr"
+    "fil",
+    "fr",
+    "hi",
+    "ms",
+    "th",
+    "ur-PK",
+    "vi",
+    "zh-TW"
   ],
   "category": "casual",
   "entry": "index.html",
@@ -63,7 +69,22 @@
       "level": 5,
       "title": {
         "en": "Clear level 5",
-        "zh": "通过第 5 关"
+        "zh": "通过第 5 关",
+        "ar": "مستوى واضح 5",
+        "de": "Schaffe Level 5",
+        "fil": "I-clear ang level 5",
+        "fr": "Réussis le niveau 5",
+        "hi": "लेवल 5 पार करें",
+        "ms": "Tamatkan tahap 5",
+        "th": "ผ่านเลเวล 5",
+        "ur-PK": "واضح سطح 5",
+        "vi": "Qua cấp 5",
+        "zh-TW": "通過第 5 關",
+        "es": "Nivel claro 5",
+        "pt-BR": "Nível 5 claro",
+        "id": "Tingkat yang jelas 5",
+        "ja": "明確なレベル5",
+        "ko": "명확한 수준 5"
       }
     },
     {
@@ -72,7 +93,22 @@
       "level": 10,
       "title": {
         "en": "Clear level 10",
-        "zh": "通过第 10 关"
+        "zh": "通过第 10 关",
+        "ar": "مستوى واضح 10",
+        "de": "Schaffe Level 10",
+        "fil": "I-clear ang level 10",
+        "fr": "Réussis le niveau 10",
+        "hi": "लेवल 10 पार करें",
+        "ms": "Tamatkan tahap 10",
+        "th": "ผ่านเลเวล 10",
+        "ur-PK": "واضح سطح 10",
+        "vi": "Qua cấp 10",
+        "zh-TW": "通過第 10 關",
+        "es": "Nivel claro 10",
+        "pt-BR": "Nível claro 10",
+        "id": "Tingkat yang jelas 10",
+        "ja": "明確レベル10",
+        "ko": "명확한 수준 10"
       }
     },
     {
@@ -81,7 +117,22 @@
       "level": 15,
       "title": {
         "en": "Clear level 15",
-        "zh": "通过第 15 关"
+        "zh": "通过第 15 关",
+        "ar": "مستوى واضح 15",
+        "de": "Klarer Ebene 15",
+        "fil": "Mga level 15",
+        "fr": "Niveau clair 15",
+        "hi": "15 स्पष्ट स्तर",
+        "ms": "Tahap yang jelas 15",
+        "th": "ระดับที่ชัดเจน 15",
+        "ur-PK": "واضح سطح 15",
+        "vi": "Tính độ rõ ràng 15",
+        "zh-TW": "透過第 15 關",
+        "es": "Nivel claro 15",
+        "pt-BR": "Nível 15",
+        "id": "Tingkat yang jelas 15",
+        "ja": "明確なレベル15",
+        "ko": "명확한 수준 15"
       }
     },
     {
@@ -90,7 +141,22 @@
       "level": 20,
       "title": {
         "en": "Clear level 20",
-        "zh": "通过第 20 关"
+        "zh": "通过第 20 关",
+        "ar": "مستوى واضح 20",
+        "de": "Klarer Niveau 20",
+        "fil": "Ang level 20",
+        "fr": "Niveau clair 20",
+        "hi": "20 स्तर स्पष्ट",
+        "ms": "Tahap yang jelas 20",
+        "th": "ระดับที่ชัดเจน 20",
+        "ur-PK": "واضح سطح 20",
+        "vi": "Tính độ rõ ràng 20",
+        "zh-TW": "透過第 20 關",
+        "es": "Nivel claro 20",
+        "pt-BR": "Nível 20",
+        "id": "Tingkat yang jelas 20",
+        "ja": "明確なレベル20",
+        "ko": "명확한 수준 20"
       }
     },
     {
@@ -99,7 +165,22 @@
       "level": 25,
       "title": {
         "en": "Clear level 25",
-        "zh": "通过第 25 关"
+        "zh": "通过第 25 关",
+        "ar": "مستوى واضح 25",
+        "de": "Schaffe Level 25",
+        "fil": "I-clear ang level 25",
+        "fr": "Réussis le niveau 25",
+        "hi": "लेवल 25 पार करें",
+        "ms": "Tamatkan tahap 25",
+        "th": "ผ่านเลเวล 25",
+        "ur-PK": "واضح سطح 25",
+        "vi": "Qua cấp 25",
+        "zh-TW": "通過第 25 關",
+        "es": "Nivel claro 25",
+        "pt-BR": "Nível 25",
+        "id": "Tingkat yang jelas 25",
+        "ja": "明確なレベル 25",
+        "ko": "명확한 수준 25"
       }
     },
     {
@@ -108,7 +189,22 @@
       "level": 30,
       "title": {
         "en": "Clear level 30",
-        "zh": "通过第 30 关"
+        "zh": "通过第 30 关",
+        "ar": "مستوى واضح 30",
+        "de": "Klarer Niveau 30",
+        "fil": "Ang level 30",
+        "fr": "Niveau clair 30",
+        "hi": "30 के स्तर",
+        "ms": "Tahap yang jelas 30",
+        "th": "ระดับที่ชัดเจน 30",
+        "ur-PK": "واضح سطح 30",
+        "vi": "Tính độ rõ ràng 30",
+        "zh-TW": "透過第 30 關",
+        "es": "Nivel de claridad 30",
+        "pt-BR": "Nível 30",
+        "id": "Tingkat yang jelas 30",
+        "ja": "明確レベル30",
+        "ko": "명확한 수준 30"
       }
     },
     {
@@ -117,7 +213,22 @@
       "level": 50,
       "title": {
         "en": "Clear level 50",
-        "zh": "通过第 50 关"
+        "zh": "通过第 50 关",
+        "ar": "مستوى واضح 50",
+        "de": "Schaffe Level 50",
+        "fil": "I-clear ang level 50",
+        "fr": "Réussis le niveau 50",
+        "hi": "लेवल 50 पार करें",
+        "ms": "Tamatkan tahap 50",
+        "th": "ผ่านเลเวล 50",
+        "ur-PK": "50 کے درجے",
+        "vi": "Qua cấp 50",
+        "zh-TW": "通過第 50 關",
+        "es": "Nivel de claridad 50",
+        "pt-BR": "Nível 50",
+        "id": "Tingkat yang jelas 50",
+        "ja": "明確レベル50",
+        "ko": "명확한 수준 50"
       }
     },
     {
@@ -126,7 +237,22 @@
       "level": 100,
       "title": {
         "en": "Clear level 100",
-        "zh": "通过第 100 关"
+        "zh": "通过第 100 关",
+        "ar": "مستوى واضح 100",
+        "de": "Schaffe Level 100",
+        "fil": "I-clear ang level 100",
+        "fr": "Réussis le niveau 100",
+        "hi": "लेवल 100 पार करें",
+        "ms": "Tamatkan tahap 100",
+        "th": "ผ่านเลเวล 100",
+        "ur-PK": "100 سے زیادہ سطح",
+        "vi": "Qua cấp 100",
+        "zh-TW": "通過第 100 關",
+        "es": "Nivel de claridad 100",
+        "pt-BR": "Nível 100",
+        "id": "Tingkat yang jelas 100",
+        "ja": "明確レベル100",
+        "ko": "명확한 수준 100"
       }
     },
     {
@@ -135,7 +261,22 @@
       "level": 250,
       "title": {
         "en": "Clear level 250",
-        "zh": "通过第 250 关"
+        "zh": "通过第 250 关",
+        "ar": "مستوى واضح 250",
+        "de": "Schaffe Level 250",
+        "fil": "I-clear ang level 250",
+        "fr": "Réussis le niveau 250",
+        "hi": "लेवल 250 पार करें",
+        "ms": "Tamatkan tahap 250",
+        "th": "ผ่านเลเวล 250",
+        "ur-PK": "صاف سطح 250",
+        "vi": "Qua cấp 250",
+        "zh-TW": "通過第 250 關",
+        "es": "nivel claro 250",
+        "pt-BR": "Nível de transparência 250",
+        "id": "Tingkat yang jelas 250",
+        "ja": "明確なレベル 250",
+        "ko": "명확한 수준 250"
       }
     },
     {
@@ -144,7 +285,22 @@
       "level": 500,
       "title": {
         "en": "Clear level 500",
-        "zh": "通过第 500 关"
+        "zh": "通过第 500 关",
+        "ar": "مستوى واضح 500",
+        "de": "Klarer Niveau 500",
+        "fil": "Mga kalidad ng 500",
+        "fr": "Niveau clair 500",
+        "hi": "500 के स्तर पर",
+        "ms": "Kelayakan 500",
+        "th": "ระดับที่ชัดเจน 500",
+        "ur-PK": "500 کے درجے",
+        "vi": "Tính năng rõ ràng 500",
+        "zh-TW": "透過第 500 關",
+        "es": "Nivel de transparencia 500",
+        "pt-BR": "Nível de transparência 500",
+        "id": "Tingkat yang jelas 500",
+        "ja": "明確なレベル500",
+        "ko": "명확한 수준 500"
       }
     },
     {
@@ -153,7 +309,22 @@
       "level": 1000,
       "title": {
         "en": "Clear level 1000",
-        "zh": "通过第 1000 关"
+        "zh": "通过第 1000 关",
+        "ar": "مستوى واضح 1000",
+        "de": "Klarer Niveau 1000",
+        "fil": "Mga Tiket ng 1000",
+        "fr": "Niveau clair 1000",
+        "hi": "1000 के स्तर पर",
+        "ms": "Tahap yang jelas 1000",
+        "th": "ระดับที่ชัดเจน 1000",
+        "ur-PK": "واضح سطح 1000",
+        "vi": "Tính độ rõ ràng 1000",
+        "zh-TW": "透過第 1000 關",
+        "es": "Nivel de claridad 1000",
+        "pt-BR": "Nível de clareza 1000",
+        "id": "Tingkat yang jelas 1000",
+        "ja": "明るいレベル1000",
+        "ko": "명확한 수준 1000"
       }
     },
     {
@@ -162,7 +333,22 @@
       "icon": "stars",
       "title": {
         "en": "Clear a level with 3 stars",
-        "zh": "三星通关"
+        "zh": "三星通关",
+        "ar": "إضاءة مستوى مع 3 نجوم",
+        "de": "Klarer ein Level mit 3 Sternen",
+        "fil": "I-clear ang isang level sa 3 mga estrella",
+        "fr": "Un niveau clair avec 3 étoiles",
+        "hi": "3 सितारों के साथ एक स्तर स्पष्ट करें",
+        "ms": "Menjelaskan tahap dengan 3 bintang",
+        "th": "แสงระดับด้วย 3 ดาว",
+        "ur-PK": "3 ستاروں کے ساتھ ایک سطح کو صاف کریں",
+        "vi": "Tải một cấp độ với 3 sao",
+        "zh-TW": "三星通關",
+        "es": "Un nivel con 3 estrellas",
+        "pt-BR": "Limpar um nível com 3 estrelas",
+        "id": "Menjelaskan tingkat dengan 3 bintang",
+        "ja": "明るいレベルで3つ星",
+        "ko": "3성급으로 레벨을 밝히기"
       }
     },
     {
@@ -171,7 +357,22 @@
       "icon": "star",
       "title": {
         "en": "Set off a prism",
-        "zh": "引爆一个棱镜"
+        "zh": "引爆一个棱镜",
+        "ar": "إلغاء الجائزة",
+        "de": "Ein Prism auszuschalten",
+        "fil": "Pagkatapos ng isang prism",
+        "fr": "Débarrassez un prism",
+        "hi": "एक प्रिस्म से बाहर",
+        "ms": "Menghapuskan Prism",
+        "th": "ปิดการรับรอง",
+        "ur-PK": "ایک پریس سے باہر",
+        "vi": "Tắt một prism",
+        "zh-TW": "引爆一個稜鏡",
+        "es": "Descargar un prism",
+        "pt-BR": "Desligue um prism",
+        "id": "Menghilangkan Prism",
+        "ja": "プレスムを解除する",
+        "ko": "프리스마를 벗어나라"
       }
     },
     {
@@ -180,7 +381,22 @@
       "icon": "target",
       "title": {
         "en": "Swap two specials together",
-        "zh": "把两个特殊宝石交换组合"
+        "zh": "把两个特殊宝石交换组合",
+        "ar": "تحويل اثنين من الميزات معا",
+        "de": "Zwischen zwei Spezialitäten zusammen",
+        "fil": "2 Mga Special sa Pag-iisip",
+        "fr": "2 spéciales ensemble",
+        "hi": "दो विशेषताओं को एक साथ बदलना",
+        "ms": "Tukar dua spesial bersama-sama",
+        "th": "สลับสองพิเศษร่วมกัน",
+        "ur-PK": "دو خصوصیات کو ایک ساتھ تبدیل کریں",
+        "vi": "Chuyển đổi hai đặc biệt cùng nhau",
+        "zh-TW": "把兩個特殊寶石交換組合",
+        "es": "Cambiar dos especialidades juntos",
+        "pt-BR": "Troque dois especialistas juntos",
+        "id": "Berganti dua spesial bersama",
+        "ja": "2 特別なものを交換する",
+        "ko": "두 개의 특별한 옵션을 함께 교환"
       }
     },
     {
@@ -189,7 +405,22 @@
       "icon": "bolt",
       "title": {
         "en": "Fill the meter and reach Fever",
-        "zh": "充满能量进入狂热"
+        "zh": "充满能量进入狂热",
+        "ar": "ملء المقياس و الوصول إلى الحمى",
+        "de": "Füllen Sie den Meter und erreichen Sie Feuer",
+        "fil": "Mag-aalis ang metro at mag-aalis ng feber",
+        "fr": "Remplissez le métro et atteignez la fièvre",
+        "hi": "मीटर भरें और बुखार तक पहुंचें",
+        "ms": "Mengisi meter dan mencapai demam",
+        "th": "ปลอกเมตรและถึงความร้อน",
+        "ur-PK": "میٹر پر چمک اور گرمی تک پہنچ جاؤ",
+        "vi": "Đặt mốc và đạt đến sốt",
+        "zh-TW": "充滿能量進入狂熱",
+        "es": "Rellena el metro y alcanza la fiebre",
+        "pt-BR": "Encha o metro e alcance a febre",
+        "id": "Mengisi meter dan sampai demam",
+        "ja": "メーターを満たし、発熱に到達する。",
+        "ko": "미터를 채우고 열에 도달하십시오."
       }
     },
     {
@@ -198,7 +429,22 @@
       "icon": "trophy",
       "title": {
         "en": "Chain 5 cascades in one move",
-        "zh": "一步连锁 5 次"
+        "zh": "一步连锁 5 次",
+        "ar": "5 سلاسل في خطوة واحدة",
+        "de": "5 Kasten in einem Schritt",
+        "fil": "5 mga kaskad na may isang pag-aalis",
+        "fr": "5 cascades en un seul mouvement",
+        "hi": "एक कदम में 5 कैस्केडों की श्रृंखला",
+        "ms": "5 rantai dalam satu langkah",
+        "th": "เชิง 5 คอสแกรดในหนึ่งย้าย",
+        "ur-PK": "ایک حرکت میں 5 کیچینج",
+        "vi": "5 chuỗi rác trong một bước",
+        "zh-TW": "一步連鎖 5 次",
+        "es": "5 Cascadas en un solo paso",
+        "pt-BR": "5 Cadeia de Cascadas em um passo",
+        "id": "5 Kaskad dalam satu gerakan",
+        "ja": "チェーン5つのキャスカッドを一歩で",
+        "ko": "5개의 쇠사슬을 한 번에 움직이게"
       }
     },
     {
@@ -207,7 +453,22 @@
       "icon": "trophy",
       "title": {
         "en": "Chain 8 cascades in one move",
-        "zh": "一步连锁 8 次"
+        "zh": "一步连锁 8 次",
+        "ar": "8 سلاسل في خطوة واحدة",
+        "de": "8 Kasten in einem Schritt",
+        "fil": "8 mga kaskad na may isang pag-aalis",
+        "fr": "8 cascades en un seul mouvement",
+        "hi": "8 चट्टानों को एक कदम में",
+        "ms": "8 Kaskad dalam satu pergerakan",
+        "th": "เชิง 8 คอสแกรดในหนึ่งย้าย",
+        "ur-PK": "ایک حرکت میں 8 کیچڈز",
+        "vi": "8 chuỗi trong một bước",
+        "zh-TW": "一步連鎖 8 次",
+        "es": "8 Cascadas en un solo paso",
+        "pt-BR": "8 Cadeia de Cascadas em um passo",
+        "id": "8 Kaskad dalam satu gerakan",
+        "ja": "チェーン8つのキャスカッドを一歩で",
+        "ko": "8개의 쇠사슬을 한 번에 움직이게 하라"
       }
     },
     {
@@ -216,7 +477,22 @@
       "icon": "crown",
       "title": {
         "en": "Swap two prisms to clear the whole board",
-        "zh": "交换两个棱镜清空整个棋盘"
+        "zh": "交换两个棱镜清空整个棋盘",
+        "ar": "تحويل اثنين من الأقواس لتنظيف الكرسي بأكمله",
+        "de": "Zwischen zwei Prisms, um das ganze Board zu löschen",
+        "fil": "Pagpalitin ang dalawang prisma para linisin ang board",
+        "fr": "Changer deux prismes pour nettoyer l'ensemble du bureau",
+        "hi": "पूरे बोर्ड को साफ करने के लिए दो प्रिस्म स्विच करें",
+        "ms": "Tukar dua prism untuk membersihkan keseluruhan papan",
+        "th": "สลับสองโครเมี่ยมเพื่อทําความสะอาดคณะกรรมการทั้งหมด",
+        "ur-PK": "2 پریموں کو تبدیل کریں تاکہ پورے بورڈ کو صاف کیا جائے",
+        "vi": "Chuyển đổi hai prisms để làm sạch toàn bộ bảng",
+        "zh-TW": "交換兩個稜鏡清空整個棋盤",
+        "es": "Cambiar dos prisms para limpiar todo el panel",
+        "pt-BR": "Troque dois prisms para limpar o painel inteiro",
+        "id": "Tukar dua prism untuk membersihkan seluruh papan",
+        "ja": "2 プレスムを交換して全体の板を掃除する",
+        "ko": "두 개의 프리즈마를 교환하여 전체 보드를 청소합니다."
       }
     },
     {
@@ -225,7 +501,22 @@
       "icon": "clock",
       "title": {
         "en": "Clear a daily board",
-        "zh": "完成一次每日棋盘"
+        "zh": "完成一次每日棋盘",
+        "ar": "إعداد جدول يومي",
+        "de": "Ein Tagesordnung zu klären",
+        "fil": "Ipinagdag ng isang daily board",
+        "fr": "Un tableau quotidien clair",
+        "hi": "एक दैनिक बोर्ड को साफ करें",
+        "ms": "Membersihkan Jadual Hari",
+        "th": "ปรับปรุงแผนที่ประจําวัน",
+        "ur-PK": "روزانہ ایک سیٹ کا استعمال کریں",
+        "vi": "Tải một bảng hàng ngày",
+        "zh-TW": "完成一次每日棋盤",
+        "es": "Conexión de un orden diario",
+        "pt-BR": "Compre um painel diário",
+        "id": "Membersihkan Lembaran Harian",
+        "ja": "日常の板を明るくする",
+        "ko": "매일 일상적인 테이블을 정리"
       }
     }
   ],
@@ -235,7 +526,22 @@
       "price": 60,
       "title": {
         "en": "Extra moves +1",
-        "zh": "额外步数 +1"
+        "zh": "额外步数 +1",
+        "ar": "المزيد من التحركات +1",
+        "de": "Mehr Bewegungen +1",
+        "fil": "Mga Pagkakaiba +1",
+        "fr": "Les plus grands + 1",
+        "hi": "अतिरिक्त गति +1",
+        "ms": "Pergerakan tambahan + 1",
+        "th": "เพิ่มเติม +1",
+        "ur-PK": "اضافی حرکتیں +1",
+        "vi": "+ Khai thác + 1",
+        "zh-TW": "額外步數 +1",
+        "es": "Más movimientos +1",
+        "pt-BR": "Mudanças adicionais +1",
+        "id": "Pergerakan tambahan +1",
+        "ja": "追加動き +1",
+        "ko": "추가 움직임 +1"
       }
     },
     {
@@ -243,7 +549,22 @@
       "price": 150,
       "title": {
         "en": "Extra moves +2",
-        "zh": "额外步数 +2"
+        "zh": "额外步数 +2",
+        "ar": "المزيد من التحركات +2",
+        "de": "Mehr Bewegungen +2",
+        "fil": "Mga Pagkakaiba +2",
+        "fr": "Plus de mouvements +2",
+        "hi": "अतिरिक्त आंदोलन +2",
+        "ms": "Pergerakan tambahan +2",
+        "th": "การเคลื่อนไหวเพิ่มเติม +2",
+        "ur-PK": "اضافی حرکت +2",
+        "vi": "+2 chuyển động thêm",
+        "zh-TW": "額外步數 +2",
+        "es": "Más movimientos +2",
+        "pt-BR": "Mudanças +2",
+        "id": "Pergerakan tambahan +2",
+        "ja": "追加動き +2",
+        "ko": "추가 움직임 +2"
       },
       "requires": "moves-1"
     },
@@ -252,7 +573,22 @@
       "price": 300,
       "title": {
         "en": "Extra moves +3",
-        "zh": "额外步数 +3"
+        "zh": "额外步数 +3",
+        "ar": "المزيد من التحركات +3",
+        "de": "Mehr Bewegungen +3",
+        "fil": "Mga Pagkakaiba +3",
+        "fr": "Plus de mouvements +3",
+        "hi": "अतिरिक्त आंदोलन +3",
+        "ms": "Pergerakan tambahan +3",
+        "th": "การเคลื่อนไหวเพิ่มเติม +3",
+        "ur-PK": "اضافی حرکت +3",
+        "vi": "+3 chuyển động thêm",
+        "zh-TW": "額外步數 +3",
+        "es": "Más movimientos +3",
+        "pt-BR": "Mudanças +3",
+        "id": "Pergerakan tambahan +3",
+        "ja": "追加動き +3",
+        "ko": "추가 움직임 +3"
       },
       "requires": "moves-2"
     },
@@ -261,7 +597,22 @@
       "price": 500,
       "title": {
         "en": "Extra moves +4",
-        "zh": "额外步数 +4"
+        "zh": "额外步数 +4",
+        "ar": "المزيد من التحركات +4",
+        "de": "Mehr Bewegungen +4",
+        "fil": "Mga Pagkakaiba +4",
+        "fr": "Plus de mouvements +4",
+        "hi": "अतिरिक्त गति +4",
+        "ms": "Pergerakan tambahan +4",
+        "th": "การเคลื่อนไหวเพิ่มเติม +4",
+        "ur-PK": "اضافی حرکتیں +4",
+        "vi": "+ 4 chuyển động",
+        "zh-TW": "額外步數 +4",
+        "es": "Más movimientos +4",
+        "pt-BR": "Mudanças +4",
+        "id": "Pergerakan tambahan +4",
+        "ja": "追加動き +4",
+        "ko": "추가 움직임 +4"
       },
       "requires": "moves-3"
     },
@@ -270,7 +621,22 @@
       "price": 800,
       "title": {
         "en": "Extra moves +5",
-        "zh": "额外步数 +5"
+        "zh": "额外步数 +5",
+        "ar": "المزيد من التحركات +5",
+        "de": "Mehr Bewegungen +5",
+        "fil": "Mga Pagkakaiba +5",
+        "fr": "Plus de mouvements +5",
+        "hi": "अतिरिक्त गति +5",
+        "ms": "Pergerakan tambahan +5",
+        "th": "การเคลื่อนไหวเพิ่มเติม +5",
+        "ur-PK": "اضافی حرکتیں +5",
+        "vi": "+ 5 chuyển động",
+        "zh-TW": "額外步數 +5",
+        "es": "Más movimientos +5",
+        "pt-BR": "Mudanças +5",
+        "id": "Pergerakan tambahan +5",
+        "ja": "追加動き +5",
+        "ko": "추가 움직임 +5"
       },
       "requires": "moves-4"
     },
@@ -279,7 +645,22 @@
       "price": 80,
       "title": {
         "en": "Start with 1 line blaster",
-        "zh": "开局带 1 个激光"
+        "zh": "开局带 1 个激光",
+        "ar": "ابدأ بـ 1 خط بليستر",
+        "de": "Beginnen Sie mit 1 Line Blaster",
+        "fil": "Mula sa 1 line blaster",
+        "fr": "Commencez par 1 ligne de blaster",
+        "hi": "1 लाइन ब्लेस्टर के साथ शुरू करें",
+        "ms": "Mulakan dengan 1 baris blaster",
+        "th": "เริ่มต้นด้วย 1 สาย Blaster",
+        "ur-PK": "1 لائن بلاٹر کے ساتھ شروع کریں",
+        "vi": "Bắt đầu với 1 dòng blaster",
+        "zh-TW": "開局帶 1 個鐳射",
+        "es": "Comienza con 1 línea de blaster",
+        "pt-BR": "Começa com 1 linha de blaster",
+        "id": "Mulai dengan 1 garis blaster",
+        "ja": "1 ラインブラスターからスタート",
+        "ko": "1 라인 블라스터로 시작합니다."
       }
     },
     {
@@ -287,7 +668,22 @@
       "price": 250,
       "title": {
         "en": "Start with 2 line blasters",
-        "zh": "开局带 2 个激光"
+        "zh": "开局带 2 个激光",
+        "ar": "ابدأ بـ 2 خطاً",
+        "de": "Beginnen Sie mit 2 Linienblastern",
+        "fil": "Mula sa 2 line blasters",
+        "fr": "Commencez par 2 lignes de blasters",
+        "hi": "2 लाइन ब्लास्टर के साथ शुरू करें",
+        "ms": "Mulakan dengan 2 baris blasters",
+        "th": "เริ่มต้นด้วย 2 สาย Blasters",
+        "ur-PK": "2 لائن بلیسٹرز کے ساتھ شروع کریں",
+        "vi": "Bắt đầu với 2 dòng blasters",
+        "zh-TW": "開局帶 2 個鐳射",
+        "es": "Comienza con 2 líneas de blasters",
+        "pt-BR": "Começa com 2 linhas de blasters",
+        "id": "Mulai dengan 2 garis blasters",
+        "ja": "2 ライン・ブラスターからスタート",
+        "ko": "2 라인 블라스터로 시작하세요"
       },
       "requires": "blaster-1"
     },
@@ -296,7 +692,22 @@
       "price": 500,
       "title": {
         "en": "Start with 3 line blasters",
-        "zh": "开局带 3 个激光"
+        "zh": "开局带 3 个激光",
+        "ar": "ابدأ بثلاثة خطوط",
+        "de": "Beginnen Sie mit 3 Linienblastern",
+        "fil": "Mula sa 3 line blasters",
+        "fr": "Commencez par 3 lignes de blasters",
+        "hi": "3 लाइन ब्लास्टर के साथ शुरू करें",
+        "ms": "Mulakan dengan 3 baris blasters",
+        "th": "เริ่มต้นด้วย 3 สาย Blasters",
+        "ur-PK": "3 لائن بلیسٹرز کے ساتھ شروع کریں",
+        "vi": "Bắt đầu với 3 dòng blasters",
+        "zh-TW": "開局帶 3 個鐳射",
+        "es": "Comienza con 3 líneas de blasters",
+        "pt-BR": "Começa com 3 linhas de blasters",
+        "id": "Mulai dengan 3 garis blasters",
+        "ja": "3 ライン・ブラスターからスタート",
+        "ko": "3 라인 블라스터로 시작하세요"
       },
       "requires": "blaster-2"
     },
@@ -305,7 +716,22 @@
       "price": 120,
       "title": {
         "en": "Start with 1 bomb",
-        "zh": "开局带 1 个炸弹"
+        "zh": "开局带 1 个炸弹",
+        "ar": "ابدأ بـ 1 قنبلة",
+        "de": "Beginnen Sie mit einer Bombe",
+        "fil": "Mula sa isang bomba",
+        "fr": "Commencez par une bombe",
+        "hi": "1 बम से शुरू करें",
+        "ms": "Mulakan dengan 1 buah bom",
+        "th": "เริ่มต้นด้วย 1 ปั๊ม",
+        "ur-PK": "1 بم سے شروع کریں",
+        "vi": "Bắt đầu với 1 quả bom",
+        "zh-TW": "開局帶 1 個炸彈",
+        "es": "Comenzando con una bomba",
+        "pt-BR": "Começando com uma bomba",
+        "id": "Mulai dengan 1 bom",
+        "ja": "1 爆弾から始まる",
+        "ko": "1 폭탄으로 시작합니다."
       }
     },
     {
@@ -313,7 +739,22 @@
       "price": 350,
       "title": {
         "en": "Start with 2 bombs",
-        "zh": "开局带 2 个炸弹"
+        "zh": "开局带 2 个炸弹",
+        "ar": "ابدأ بـ 2 قنبلة",
+        "de": "Beginnen Sie mit zwei Bomben",
+        "fil": "Pagkatapos ng dalawang bombe",
+        "fr": "Commencez par deux bombes",
+        "hi": "2 बम से शुरू करें",
+        "ms": "Bermula dengan 2 buah bom",
+        "th": "เริ่มต้นด้วย 2 ปั๊ม",
+        "ur-PK": "2 بم سے شروع کریں",
+        "vi": "Bắt đầu với 2 quả bom",
+        "zh-TW": "開局帶 2 個炸彈",
+        "es": "Comenzando con dos bombas",
+        "pt-BR": "Começa com duas bombas",
+        "id": "Mulai dengan 2 bom",
+        "ja": "爆弾2発から始まる",
+        "ko": "2 폭탄으로 시작합니다."
       },
       "requires": "bomb-1"
     },
@@ -322,7 +763,22 @@
       "price": 700,
       "title": {
         "en": "Start with 3 bombs",
-        "zh": "开局带 3 个炸弹"
+        "zh": "开局带 3 个炸弹",
+        "ar": "ابدأ بثلاث قنابل",
+        "de": "Beginnen Sie mit 3 Bomben",
+        "fil": "Pagkatapos ng 3 mga bombe",
+        "fr": "Commencez par 3 bombes",
+        "hi": "3 बम से शुरू करें",
+        "ms": "Bermula dengan 3 buah bom",
+        "th": "เริ่มต้นด้วย 3 ปั๊ม",
+        "ur-PK": "3 بم سے شروع کریں",
+        "vi": "Bắt đầu với 3 quả bom",
+        "zh-TW": "開局帶 3 個炸彈",
+        "es": "Comenzando con tres bombas",
+        "pt-BR": "Começa com 3 bombas",
+        "id": "Mulai dengan 3 bom",
+        "ja": "3 爆弾から始まる",
+        "ko": "3 폭탄으로 시작합니다."
       },
       "requires": "bomb-2"
     },
@@ -331,7 +787,22 @@
       "price": 400,
       "title": {
         "en": "Start with 1 prism",
-        "zh": "开局带 1 个棱镜"
+        "zh": "开局带 1 个棱镜",
+        "ar": "ابدأ بـ 1 بريزما",
+        "de": "Beginnen Sie mit 1 Prism",
+        "fil": "Mula sa 1 prism",
+        "fr": "Commencez par 1 prism",
+        "hi": "1 प्रिस्म से शुरू करें",
+        "ms": "Mulakan dengan 1 Prism",
+        "th": "เริ่มต้นด้วย 1 prism",
+        "ur-PK": "1 پرزما کے ساتھ شروع کریں",
+        "vi": "Bắt đầu với 1 prism",
+        "zh-TW": "開局帶 1 個稜鏡",
+        "es": "Comienza con 1 prism",
+        "pt-BR": "Começa com 1 prism",
+        "id": "Mulai dengan 1 Prism",
+        "ja": "1 プリズムから始まる",
+        "ko": "1 프리스마로 시작하세요"
       }
     },
     {
@@ -339,7 +810,22 @@
       "price": 1000,
       "title": {
         "en": "Start with 2 prisms",
-        "zh": "开局带 2 个棱镜"
+        "zh": "开局带 2 个棱镜",
+        "ar": "ابدأ بـ 2 أرقام",
+        "de": "Beginnen Sie mit 2 Prisms",
+        "fil": "Mula sa 2 prisms",
+        "fr": "Commencez par 2 prisms",
+        "hi": "2 प्रिस्म से शुरू करें",
+        "ms": "Mulakan dengan 2 prisms",
+        "th": "เริ่มต้นด้วย 2 ใบพัด",
+        "ur-PK": "2 Prisms کے ساتھ شروع کریں",
+        "vi": "Bắt đầu với 2 Prisms",
+        "zh-TW": "開局帶 2 個稜鏡",
+        "es": "Comenzar con dos prisms",
+        "pt-BR": "Começa com 2 prisms",
+        "id": "Mulai dengan 2 Prisms",
+        "ja": "2 プリズムから始める",
+        "ko": "2 프리스마스로 시작하세요"
       },
       "requires": "prism-1"
     },
@@ -348,7 +834,22 @@
       "price": 100,
       "title": {
         "en": "Fever charge +15%",
-        "zh": "狂热充能 +15%"
+        "zh": "狂热充能 +15%",
+        "ar": "الحمى +15%",
+        "de": "Feuergebühr +15%",
+        "fil": "Ang mga ito ay may mga kalidad ng +15%",
+        "fr": "Feuillot +15%",
+        "hi": "बुखार का शुल्क +15%",
+        "ms": "Hujan yang boleh dibayar +15%",
+        "th": "ร้อนแรง +15%",
+        "ur-PK": "گرمی کا اضافہ +15٪",
+        "vi": "Nhiệt độ +15%",
+        "zh-TW": "狂熱充能 +15%",
+        "es": "Fomento de la fiebre +15%",
+        "pt-BR": "Fim de carga +15%",
+        "id": "Demam berisi 15 persen",
+        "ja": "熱料金 +15%",
+        "ko": "뜨거운 비용 +15%"
       }
     },
     {
@@ -356,7 +857,22 @@
       "price": 300,
       "title": {
         "en": "Fever charge +30%",
-        "zh": "狂热充能 +30%"
+        "zh": "狂热充能 +30%",
+        "ar": "الحمى +30%",
+        "de": "Feuergebühr +30%",
+        "fil": "Ang mga ito ay may isang kalidad ng +30%",
+        "fr": "Faute de charge +30%",
+        "hi": "बुखार का भुगतान +30%",
+        "ms": "Hujan berkurangan +30%",
+        "th": "ความร้อน +30%",
+        "ur-PK": "گرمی کا اضافہ +30٪",
+        "vi": "Nhiệt độ +30%",
+        "zh-TW": "狂熱充能 +30%",
+        "es": "Fomento de la fiebre +30%",
+        "pt-BR": "Fim de fogo +30%",
+        "id": "Demam berisi 30%",
+        "ja": "熱料金 +30%",
+        "ko": "뜨거운 비용 +30%"
       },
       "requires": "fever-1"
     },
@@ -365,7 +881,22 @@
       "price": 600,
       "title": {
         "en": "Fever charge +45%",
-        "zh": "狂热充能 +45%"
+        "zh": "狂热充能 +45%",
+        "ar": "الحمى +45%",
+        "de": "Feuergebühr +45%",
+        "fil": "Mga kalidad ng pag-aalis +45%",
+        "fr": "Froid + 45 %",
+        "hi": "बुखार का शुल्क +45%",
+        "ms": "Hujan berkurangan +45%",
+        "th": "ร้อนแรง +45%",
+        "ur-PK": "گرمی کا اضافہ +45٪",
+        "vi": "Sức khỏe sốt +45%",
+        "zh-TW": "狂熱充能 +45%",
+        "es": "Fomento de la fiebre +45%",
+        "pt-BR": "Fim de carga +45%",
+        "id": "Demam berisi 45%",
+        "ja": "熱料金 +45%",
+        "ko": "뜨거운 비용 +45%"
       },
       "requires": "fever-2"
     },
@@ -374,7 +905,22 @@
       "price": 100,
       "title": {
         "en": "1 undo a level after level 100",
-        "zh": "100 关后每关撤回 1 次"
+        "zh": "100 关后每关撤回 1 次",
+        "ar": "1 و1 بعد مستوى 100",
+        "de": "1 undo ein Niveau nach Level 100",
+        "fil": "1 Undo isang level pagkatapos ng level 100",
+        "fr": "1 et un niveau après le niveau 100",
+        "hi": "1 और 100 के बाद एक स्तर",
+        "ms": "1 dan satu tahap selepas tahap 100",
+        "th": "1 undo ระดับหลังจากระดับ 100",
+        "ur-PK": "1 اور 100 کے بعد ایک سطح",
+        "vi": "1 Undo một cấp sau mức 100",
+        "zh-TW": "100 關後每關撤回 1 次",
+        "es": "1 y un nivel después de nivel 100",
+        "pt-BR": "1o e um nível após o nível 100",
+        "id": "1 dan 1 level setelah level 100",
+        "ja": "1位 レベル100後",
+        "ko": "1 밑에 레벨 100"
       }
     },
     {
@@ -382,7 +928,22 @@
       "price": 250,
       "title": {
         "en": "2 undos a level after level 100",
-        "zh": "100 关后每关撤回 2 次"
+        "zh": "100 关后每关撤回 2 次",
+        "ar": "2 وحدة بعد مستوى 100",
+        "de": "2 undos ein Level nach Level 100",
+        "fil": "2 Undos isang level pagkatapos ng level 100",
+        "fr": "2 unités après niveau 100",
+        "hi": "2 और 100 के बाद एक स्तर",
+        "ms": "2 Undos satu tahap selepas tahap 100",
+        "th": "2 undos a level หลังจาก level 100",
+        "ur-PK": "2 وڈوس ایک سطح 100 کے بعد",
+        "vi": "2 Undos một cấp sau mức 100",
+        "zh-TW": "100 關後每關撤回 2 次",
+        "es": "2 unos un nivel después de nivel 100",
+        "pt-BR": "2 e 1 nível após o nível 100",
+        "id": "2 Undos Level Setelah Level 100",
+        "ja": "2 レベル 1 レベル 100",
+        "ko": "2 밑에 레벨 후 레벨 100"
       },
       "requires": "undo-1"
     },
@@ -391,7 +952,22 @@
       "price": 500,
       "title": {
         "en": "3 undos a level after level 100",
-        "zh": "100 关后每关撤回 3 次"
+        "zh": "100 关后每关撤回 3 次",
+        "ar": "3 أسفل مستوى بعد مستوى 100",
+        "de": "3 undos ein Level nach Level 100",
+        "fil": "3 Undos isang level pagkatapos ng level 100",
+        "fr": "3 un niveau après niveau 100",
+        "hi": "3 और 100 के स्तर के बाद एक स्तर",
+        "ms": "3 Undos tahap selepas tahap 100",
+        "th": "3 undos a level หลังจาก level 100",
+        "ur-PK": "3 وڈوس ایک سطح کے بعد 100",
+        "vi": "3 Undos một cấp sau mức 100",
+        "zh-TW": "100 關後每關撤回 3 次",
+        "es": "3 unidad a nivel después de nivel 100",
+        "pt-BR": "3 baixar um nível após o nível 100",
+        "id": "3 Undos Level Setelah Level 100",
+        "ja": "レベル100の後1位",
+        "ko": "3 단계 1 레벨 100"
       },
       "requires": "undo-2"
     }

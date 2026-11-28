@@ -520,12 +520,12 @@
   vertical-align: middle;
 }
 .end-sub { margin: 0; color: #cdd2e0; }
-.end-goals { list-style: none; padding: 0; margin: 10px 0; text-align: left; display: inline-block; }
+.end-goals { list-style: none; padding: 0; margin: 10px 0; text-align: start; display: inline-block; }
 .end-goals li { display: flex; align-items: center; gap: 8px; }
 .end-goals li.done { color: #4af0a4; }
 .end-coins { font-size: 22px; font-weight: 700; color: #ffd23f; margin: 10px 0 0; animation: star-in 0.5s 0.6s both; }
 .end-note { display: block; margin: 10px auto 0; color: #cdd2e0; font-size: 14px; }
-.gem-panel.shop { width: min(620px, 100%); text-align: left; }
+.gem-panel.shop { width: min(620px, 100%); text-align: start; }
 .shop-head { display: flex; justify-content: space-between; align-items: flex-start; }
 .shop-head h2 { margin: 0; }
 .shop-head .eyebrow { margin: 0; }

@@ -114,7 +114,12 @@ test("game.json lists Gem Surge under Casual", () => {
 });
 
 test("game.json's shop matches the upgrades", () => {
-  assert.deepEqual(game.shop, shopManifest());
+  assert.deepEqual(
+    game.shop.map(({ title: { en, zh }, ...item }) => ({ ...item, title: { en, zh } })),
+    shopManifest(),
+  );
+  for (const { title } of game.shop)
+    for (const locale of game.languages) assert.ok(Object.hasOwn(title, locale === "zh-CN" ? "zh" : locale), locale);
   for (const item of game.shop) assert.ok(item.price > 0 && item.price <= 1000, item.id);
 });
 

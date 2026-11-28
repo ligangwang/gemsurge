@@ -127,6 +127,8 @@ const SPEECH_LANG: Record<string, string> = {
   vi: "vi-VN",
   de: "de-DE",
   fr: "fr-FR",
+  ar: "ar-SA",
+  "ur-PK": "ur-PK",
 };
 
 // Browsers load their voices late, so ask early: the first cheer then has them.

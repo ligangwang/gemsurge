@@ -26,7 +26,7 @@ test("there is a pack for every language but English, and game.json lists them a
   assert.deepEqual([...LANGUAGES].sort(), ["en", ...files].sort());
   assert.deepEqual([...game.languages].sort(), [...LANGUAGES].sort());
   assert.equal(game.languages[0], "en");
-  assert.deepEqual(LANGUAGES, ["en", "zh-CN", "es", "pt-BR", "id", "ja", "ko", "zh-TW", "th", "ms", "fil", "hi", "vi", "de", "fr"]);
+  assert.deepEqual(LANGUAGES, game.languages);
 });
 
 test("game.json has a title and description in every language it lists", () => {
