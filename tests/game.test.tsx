@@ -307,6 +307,14 @@ test("speaks every language dingn gives it, in its own words", () => {
     id: ["Main", "Papan harian", "Hutan Kristal"],
     ja: ["プレイ", "デイリーボード", "クリスタルの森"],
     ko: ["플레이", "오늘의 보드", "수정 숲"],
+    "zh-TW": ["開始", "每日棋盤", "水晶森林"],
+    th: ["เล่น", "กระดานประจำวัน", "ป่าคริสตัล"],
+    ms: ["Main", "Papan harian", "Hutan Kristal"],
+    fil: ["Laro", "Daily board", "Kagubatang Kristal"],
+    hi: ["खेलें", "डेली बोर्ड", "क्रिस्टल वन"],
+    vi: ["Chơi", "Bàn chơi hằng ngày", "Rừng Pha Lê"],
+    de: ["Spielen", "Tagesbrett", "Kristallwald"],
+    fr: ["Jouer", "Plateau du jour", "Forêt de Cristal"],
   };
   for (const [locale, [playWord, daily, world]] of Object.entries(words)) {
     fakeSdk(false, locale);
@@ -314,8 +322,11 @@ test("speaks every language dingn gives it, in its own words", () => {
     expect(screen.getByRole("button", { name: playWord }), locale).toBeTruthy();
     expect(screen.getByRole("button", { name: daily }), locale).toBeTruthy();
     expect(screen.getAllByText(new RegExp(world)).length, locale).toBeGreaterThan(0);
-    // Never the Chinese text (Japanese writes kanji, so look for the Chinese words).
-    expect(document.body.textContent, locale).not.toMatch(locale === "ja" ? /开始|每日棋盘|水晶森林/ : /[\u4e00-\u9fff]/);
+    // Never the Simplified Chinese text (Japanese and Traditional Chinese
+    // write Chinese characters too, so look for the Simplified words).
+    expect(document.body.textContent, locale).not.toMatch(
+      locale === "ja" ? /开始|每日棋盘|水晶森林/ : locale === "zh-TW" ? /开始|每日棋盘|关卡|升级/ : /[\u4e00-\u9fff]/,
+    );
     cleanup();
   }
 });

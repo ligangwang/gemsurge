@@ -1,6 +1,6 @@
 {
   "id": "gemsurge",
-  "version": "1.6.9",
+  "version": "1.7.0",
   "title": {
     "en": "Gem Surge",
     "zh": "宝石狂潮",
@@ -8,7 +8,15 @@
     "pt-BR": "Gem Surge",
     "id": "Gem Surge",
     "ja": "Gem Surge",
-    "ko": "Gem Surge"
+    "ko": "Gem Surge",
+    "zh-TW": "寶石狂潮",
+    "th": "Gem Surge",
+    "ms": "Gem Surge",
+    "fil": "Gem Surge",
+    "hi": "Gem Surge",
+    "vi": "Gem Surge",
+    "de": "Gem Surge",
+    "fr": "Gem Surge"
   },
   "description": {
     "en": "A 3D match-3: swap glowing gems, build line blasters, bombs and prisms, combine them for huge chain reactions, and surge through 10,000 levels in rounds of 10, with a new title and reward each round, plus a daily board.",
@@ -17,7 +25,15 @@
     "pt-BR": "Um jogo de combinar 3 em 3D: troque gemas brilhantes, crie lasers, bombas e prismas, combine-os para reações em cadeia enormes e avance por 10.000 níveis em rodadas de 10, com um título e uma recompensa novos a cada rodada, além de um tabuleiro diário.",
     "id": "Match-3 3D: tukar permata yang bersinar, buat laser, bom, dan prisma, gabungkan untuk reaksi berantai yang dahsyat, dan taklukkan 10.000 level dalam ronde berisi 10 level, dengan gelar dan hadiah baru setiap ronde, plus papan harian.",
     "ja": "3D のマッチ3パズル。光る宝石を入れ替えて、レーザーや爆弾、プリズムを作り、組み合わせて大連鎖を起こそう。10 レベルずつのラウンドで 10,000 レベルに挑戦。ラウンドごとに新しい称号とごほうびがもらえ、デイリーボードもあります。",
-    "ko": "3D 매치3 게임: 빛나는 보석을 바꿔 레이저, 폭탄, 프리즘을 만들고, 서로 합쳐 엄청난 연쇄 반응을 일으켜 보세요. 10레벨씩 이어지는 라운드로 10,000레벨에 도전하고, 라운드마다 새 칭호와 보상을 받아요. 오늘의 보드도 있어요."
+    "ko": "3D 매치3 게임: 빛나는 보석을 바꿔 레이저, 폭탄, 프리즘을 만들고, 서로 합쳐 엄청난 연쇄 반응을 일으켜 보세요. 10레벨씩 이어지는 라운드로 10,000레벨에 도전하고, 라운드마다 새 칭호와 보상을 받아요. 오늘의 보드도 있어요.",
+    "zh-TW": "3D 三消遊戲：交換發光寶石，做出雷射、炸彈和稜鏡，組合它們引發連鎖爆炸，闖過 10000 關，每 10 關一局，每局都有新稱號和獎勵，還有每日棋盤。",
+    "th": "เกมจับคู่สาม 3 มิติ: สลับอัญมณีเรืองแสง สร้างเลเซอร์ ระเบิด และปริซึม ผสมกันเพื่อปฏิกิริยาลูกโซ่สุดอลังการ และพุ่งผ่าน 10,000 เลเวลในรอบละ 10 เลเวล พร้อมฉายาและรางวัลใหม่ทุกรอบ รวมถึงกระดานประจำวัน",
+    "ms": "Match-3 3D: tukar permata yang bercahaya, bina laser, bom dan prisma, gabungkan untuk tindak balas berantai yang hebat, dan rentasi 10,000 tahap dalam pusingan 10 tahap, dengan gelaran dan ganjaran baharu setiap pusingan, serta papan harian.",
+    "fil": "Isang 3D match-3: magpalit ng kumikinang na hiyas, gumawa ng laser, bomba at prism, pagsamahin sila para sa malalaking chain reaction, at lampasan ang 10,000 level sa mga round na tig-10, may bagong titulo at premyo bawat round, pati daily board.",
+    "hi": "एक 3D मैच-3 गेम: चमकते रत्न बदलें, लेज़र, बम और प्रिज़्म बनाएँ, उन्हें मिलाकर ज़बरदस्त चेन रिएक्शन करें, और 10 लेवल के राउंड में 10,000 लेवल पार करें, हर राउंड में नया टाइटल और इनाम, साथ में डेली बोर्ड भी।",
+    "vi": "Game ghép 3 3D: đổi chỗ những viên đá quý phát sáng, tạo laser, bom và lăng kính, kết hợp chúng để tạo phản ứng dây chuyền cực lớn, và vượt qua 10.000 cấp theo từng vòng 10 cấp, mỗi vòng có danh hiệu và phần thưởng mới, cùng bàn chơi hằng ngày.",
+    "de": "Ein 3D-Match-3: Tausche leuchtende Edelsteine, baue Laser, Bomben und Prismen, kombiniere sie zu riesigen Kettenreaktionen und stürme durch 10.000 Level in Runden zu je 10, mit neuem Titel und neuer Belohnung in jeder Runde, dazu ein Tagesbrett.",
+    "fr": "Un match-3 en 3D : échange des gemmes lumineuses, crée des lasers, des bombes et des prismes, combine-les pour d'énormes réactions en chaîne et traverse 10 000 niveaux en manches de 10, avec un nouveau titre et une récompense à chaque manche, plus un plateau du jour."
   },
   "languages": [
     "en",
@@ -26,7 +42,15 @@
     "pt-BR",
     "id",
     "ja",
-    "ko"
+    "ko",
+    "zh-TW",
+    "th",
+    "ms",
+    "fil",
+    "hi",
+    "vi",
+    "de",
+    "fr"
   ],
   "category": "casual",
   "entry": "index.html",

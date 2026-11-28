@@ -107,7 +107,7 @@ const note = (step: number, base = 523.25) =>
 
 // Voices that sound young and bright come first; any other woman's voice is next best.
 const GIRL_VOICES =
-  /xiaoyi|xiaoxiao|xiaomeng|xiaoshuang|ting-?ting|mei-?jia|sin-?ji|yaoyao|ana\b|jenny|aria|samantha|shelley|sandy|flo\b|paulina|monica|m[oó]nica|luciana|francisca|damayanti|gadis|kyoko|nanami|o-?ren|yuna|sun-?hi/i;
+  /xiaoyi|xiaoxiao|xiaomeng|xiaoshuang|ting-?ting|mei-?jia|sin-?ji|yaoyao|ana\b|jenny|aria|samantha|shelley|sandy|flo\b|paulina|monica|m[oó]nica|luciana|francisca|damayanti|gadis|kyoko|nanami|o-?ren|yuna|sun-?hi|hsiao-?chen|hsiao-?yu|kanya|premwadee|amira|yasmin|blessica|lekha|swara|linh\b|hoaimy|anna\b|katja|am[eé]lie|audrey|denise/i;
 const SOFT_VOICES = /female|woman|girl|huihui|karen|victoria|zira|moira|tessa|google/i;
 
 /** The speech language for each of the game's languages. */
@@ -119,6 +119,14 @@ const SPEECH_LANG: Record<string, string> = {
   id: "id-ID",
   ja: "ja-JP",
   ko: "ko-KR",
+  "zh-TW": "zh-TW",
+  th: "th-TH",
+  ms: "ms-MY",
+  fil: "fil-PH",
+  hi: "hi-IN",
+  vi: "vi-VN",
+  de: "de-DE",
+  fr: "fr-FR",
 };
 
 // Browsers load their voices late, so ask early: the first cheer then has them.
