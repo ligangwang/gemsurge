@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "Du wärst Nr. {0} von {1}.",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "{0} hat schon eine Herausforderung in dieser Runde. Du wärst Nr. {1} von {2}.",
   "{0} already has a challenge on this round.": "{0} hat schon eine Herausforderung in dieser Runde.",
-  "Join the challenge": "Mitmachen"
+  "Join the challenge": "Mitmachen",
+  "Restart": "Neu starten",
+  "Restart level {0}?": "Level {0} neu starten?",
+  "Restart the daily board?": "Tagesbrett neu starten?",
+  "Your moves and score so far will be lost.": "Deine bisherigen Züge und Punkte gehen verloren.",
+  "Supernovas you set off this time are not given back.": "Supernovas, die du diesmal gezündet hast, bekommst du nicht zurück.",
+  "Keep playing": "Weiterspielen"
 }

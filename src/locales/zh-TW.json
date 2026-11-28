@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "你的成績可排第 {0} 名（共 {1} 人）。",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "這一關已有 {0} 的挑戰。你的成績可排第 {1} 名（共 {2} 人）。",
   "{0} already has a challenge on this round.": "這一關已有 {0} 的挑戰。",
-  "Join the challenge": "加入挑戰"
+  "Join the challenge": "加入挑戰",
+  "Restart": "重新開始",
+  "Restart level {0}?": "重新開始第 {0} 關？",
+  "Restart the daily board?": "重新開始每日棋盤？",
+  "Your moves and score so far will be lost.": "目前的步數和分數都會作廢。",
+  "Supernovas you set off this time are not given back.": "這一局用掉的超新星不會退還。",
+  "Keep playing": "繼續玩"
 }

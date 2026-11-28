@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "Anda akan berada di tempat {0} daripada {1}.",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "{0} sudah mempunyai cabaran dalam pusingan ini. Anda akan berada di tempat {1} daripada {2}.",
   "{0} already has a challenge on this round.": "{0} sudah mempunyai cabaran dalam pusingan ini.",
-  "Join the challenge": "Sertai cabaran"
+  "Join the challenge": "Sertai cabaran",
+  "Restart": "Mula semula",
+  "Restart level {0}?": "Mula semula tahap {0}?",
+  "Restart the daily board?": "Mula semula papan harian?",
+  "Your moves and score so far will be lost.": "Langkah dan markah anda setakat ini akan hilang.",
+  "Supernovas you set off this time are not given back.": "Supernova yang anda gunakan kali ini tidak akan dikembalikan.",
+  "Keep playing": "Teruskan bermain"
 }

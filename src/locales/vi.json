@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "Bạn sẽ đứng thứ {0}/{1}.",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "{0} đã có thử thách ở vòng này. Bạn sẽ đứng thứ {1}/{2}.",
   "{0} already has a challenge on this round.": "{0} đã có thử thách ở vòng này.",
-  "Join the challenge": "Tham gia thử thách"
+  "Join the challenge": "Tham gia thử thách",
+  "Restart": "Chơi lại từ đầu",
+  "Restart level {0}?": "Chơi lại cấp {0} từ đầu?",
+  "Restart the daily board?": "Chơi lại bàn chơi hằng ngày từ đầu?",
+  "Your moves and score so far will be lost.": "Số nước đi và điểm hiện có sẽ bị mất.",
+  "Supernovas you set off this time are not given back.": "Các Siêu tân tinh đã dùng lần này sẽ không được hoàn lại.",
+  "Keep playing": "Chơi tiếp"
 }

@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "Magiging No. {0} ka sa {1}.",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "May hamon na si {0} sa round na ito. Magiging No. {1} ka sa {2}.",
   "{0} already has a challenge on this round.": "May hamon na si {0} sa round na ito.",
-  "Join the challenge": "Sumali sa hamon"
+  "Join the challenge": "Sumali sa hamon",
+  "Restart": "I-restart",
+  "Restart level {0}?": "I-restart ang level {0}?",
+  "Restart the daily board?": "I-restart ang daily board?",
+  "Your moves and score so far will be lost.": "Mawawala ang mga galaw at score mo hanggang ngayon.",
+  "Supernovas you set off this time are not given back.": "Hindi na ibabalik ang mga Supernova na nagamit mo ngayon.",
+  "Keep playing": "Maglaro pa"
 }

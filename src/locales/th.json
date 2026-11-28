@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "คุณจะได้อันดับ {0} จาก {1}",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "{0} มีคำท้าในรอบนี้อยู่แล้ว คุณจะได้อันดับ {1} จาก {2}",
   "{0} already has a challenge on this round.": "{0} มีคำท้าในรอบนี้อยู่แล้ว",
-  "Join the challenge": "เข้าร่วมคำท้า"
+  "Join the challenge": "เข้าร่วมคำท้า",
+  "Restart": "เริ่มใหม่",
+  "Restart level {0}?": "เริ่มเลเวล {0} ใหม่ไหม",
+  "Restart the daily board?": "เริ่มกระดานประจำวันใหม่ไหม",
+  "Your moves and score so far will be lost.": "จำนวนตาเดินและคะแนนที่ได้จนถึงตอนนี้จะหายไป",
+  "Supernovas you set off this time are not given back.": "ซูเปอร์โนวาที่ใช้ไปในรอบนี้จะไม่ได้คืน",
+  "Keep playing": "เล่นต่อ"
 }

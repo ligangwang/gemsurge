@@ -197,5 +197,11 @@
   "You would be No. {0} of {1}.": "आप {1} में से नंबर {0} पर होंगे।",
   "{0} already has a challenge on this round. You would be No. {1} of {2}.": "इस राउंड पर {0} की चुनौती पहले से है। आप {2} में से नंबर {1} पर होंगे।",
   "{0} already has a challenge on this round.": "इस राउंड पर {0} की चुनौती पहले से है।",
-  "Join the challenge": "चुनौती में शामिल हों"
+  "Join the challenge": "चुनौती में शामिल हों",
+  "Restart": "फिर से शुरू करें",
+  "Restart level {0}?": "लेवल {0} फिर से शुरू करें?",
+  "Restart the daily board?": "डेली बोर्ड फिर से शुरू करें?",
+  "Your moves and score so far will be lost.": "अब तक की आपकी चालें और स्कोर मिट जाएँगे।",
+  "Supernovas you set off this time are not given back.": "इस बार इस्तेमाल किए गए सुपरनोवा वापस नहीं मिलेंगे।",
+  "Keep playing": "खेलते रहें"
 }
