@@ -310,7 +310,7 @@ test("speaks every language dingn gives it, in its own words", () => {
     "zh-TW": ["開始", "每日棋盤", "水晶森林"],
     th: ["เล่น", "กระดานประจำวัน", "ป่าคริสตัล"],
     ms: ["Main", "Papan harian", "Hutan Kristal"],
-    fil: ["Laro", "Daily board", "Kagubatang Kristal"],
+    fil: ["Laro", "Board ng araw", "Kagubatang Kristal"],
     hi: ["खेलें", "डेली बोर्ड", "क्रिस्टल वन"],
     vi: ["Chơi", "Bàn chơi hằng ngày", "Rừng Pha Lê"],
     de: ["Spielen", "Tagesbrett", "Kristallwald"],
